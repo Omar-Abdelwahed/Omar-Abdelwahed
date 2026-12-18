@@ -34,6 +34,22 @@ Looking for a **SOC / blue-team internship** or a **working-student role** in Ge
   </tr>
   <tr>
     <td>
+      <a href="https://github.com/Omar-Abdelwahed/banking-soc-threat-intel"><b>banking-soc-threat-intel</b></a><br>
+      <sub>SOC · Detection · SOAR</sub>
+    </td>
+    <td>Six-zone banking SOC (team project): I built the SOC and Bank-Core zones, a Cortex responder that blocks attackers on OPNsense, and Shuffle workflows for threat scoring and escalating bans.</td>
+    <td>
+      <img src="https://img.shields.io/badge/Wazuh-0A1622?style=flat-square" alt="Wazuh">
+      <img src="https://img.shields.io/badge/Suricata-0A1622?style=flat-square" alt="Suricata">
+      <img src="https://img.shields.io/badge/TheHive-0A1622?style=flat-square" alt="TheHive">
+      <img src="https://img.shields.io/badge/Cortex-0A1622?style=flat-square" alt="Cortex">
+      <img src="https://img.shields.io/badge/MISP-0A1622?style=flat-square" alt="MISP">
+      <img src="https://img.shields.io/badge/Shuffle-0A1622?style=flat-square" alt="Shuffle">
+      <img src="https://img.shields.io/badge/pfSense-0A1622?style=flat-square&logo=pfsense&logoColor=2DD4BF" alt="pfSense">
+    </td>
+  </tr>
+  <tr>
+    <td>
       <a href="https://github.com/Omar-Abdelwahed/devsecops-project"><b>devsecops-project</b></a><br>
       <sub>DevSecOps · AppSec</sub>
     </td>
@@ -91,7 +107,7 @@ Looking for a **SOC / blue-team internship** or a **working-student role** in Ge
 
 <br>
 
-**Also built:** the SOC and Bank-Core zones of a 6-zone **banking SOC** (team project): Wazuh + Suricata, TheHive, Cortex and MISP, a custom Cortex responder that blocks attacker IPs on OPNsense, Shuffle workflows for threat scoring and escalating DDoS bans, and LUKS-encrypted storage. Also a hardened **Active Directory** environment audited with PingCastle for privilege-escalation and Kerberoasting paths.
+**Also built:** a hardened **Active Directory** environment audited with PingCastle for privilege-escalation and Kerberoasting paths.
 
 <br>
 
