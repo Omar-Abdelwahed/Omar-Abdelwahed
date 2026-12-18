@@ -18,7 +18,7 @@
 
 ## About
 
-Cybersecurity engineering student at ESPRIT (Tunis), on an exchange semester at Philipps-Universität Marburg. I build and run blue-team setups end to end: detection rules in Wazuh and Suricata mapped to MITRE ATT&CK, cases in TheHive enriched with Cortex and MISP, and response playbooks in Shuffle. My research internship was in detection engineering, using explainable machine learning to tell malicious accounts from real ones.
+Cybersecurity engineering student at ESPRIT (Tunis), on an exchange semester at Philipps-Universität Marburg. I build and run blue-team setups end to end: Wazuh and Suricata for detection, rules mapped to MITRE ATT&CK, cases in TheHive enriched with Cortex and MISP, and automated response through my own Cortex responder and Shuffle workflows. My research internship was in detection engineering, using explainable machine learning to tell malicious accounts from real ones.
 
 Looking for a **SOC / blue-team internship** or a **working-student role** in Germany. English C1 · French · Arabic · German A2 (learning).
 
@@ -91,7 +91,7 @@ Looking for a **SOC / blue-team internship** or a **working-student role** in Ge
 
 <br>
 
-**Also built:** a segmented, ISO 27001-aligned **banking SOC** (Suricata, Wazuh with custom rules, OPNsense, TheHive, Cortex, MISP, Shuffle SOAR, AI-based anomaly and CVE risk scoring) and a hardened **Active Directory** environment audited with PingCastle for privilege-escalation and Kerberoasting paths.
+**Also built:** the SOC and Bank-Core zones of a 6-zone **banking SOC** (team project): Wazuh + Suricata, TheHive, Cortex and MISP, a custom Cortex responder that blocks attacker IPs on OPNsense, Shuffle workflows for threat scoring and escalating DDoS bans, and LUKS-encrypted storage. Also a hardened **Active Directory** environment audited with PingCastle for privilege-escalation and Kerberoasting paths.
 
 <br>
 
