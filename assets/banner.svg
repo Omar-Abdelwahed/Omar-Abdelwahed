@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Omar Abdelwahed, cybersecurity engineering student, SOC and blue team">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1622"/>
+      <stop offset="1" stop-color="#05080D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.5" r="0.42">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="veil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A1622" stop-opacity="0.96"/>
+      <stop offset="0.55" stop-color="#0A1622" stop-opacity="0.55"/>
+      <stop offset="0.8" stop-color="#0A1622" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2DD4BF" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+
+  <style>
+    .ring { fill: none; stroke: #2DD4BF; stroke-width: 1.2; }
+    .beam { transform-origin: 960px 160px; animation: spin 6s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .blip { fill: #F59E0B; animation: pulse 3s ease-in-out infinite; }
+    .blip.b2 { animation-delay: 1.2s; } .blip.b3 { animation-delay: 2.1s; fill: #2DD4BF; }
+    @keyframes pulse { 0%,100% { opacity: 0.15; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .beam, .blip { animation: none; } }
+    .name { font-family: 'Arial Narrow', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-weight: 900; font-stretch: condensed; font-size: 78px; fill: #F1F5F9; }
+    .text { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 20px; fill: #CBD5E1; }
+    .mono { font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+
+    <!-- Radar: a SOC watching the network -->
+    <g opacity="0.85">
+      <circle class="ring" cx="960" cy="160" r="40" stroke-opacity="0.35"/>
+      <circle class="ring" cx="960" cy="160" r="85" stroke-opacity="0.28"/>
+      <circle class="ring" cx="960" cy="160" r="130" stroke-opacity="0.2"/>
+      <circle class="ring" cx="960" cy="160" r="175" stroke-opacity="0.12"/>
+      <path d="M785 160H1135M960 -15V335" stroke="#2DD4BF" stroke-opacity="0.12"/>
+      <path class="beam" d="M960 160 L1135 160 A175 175 0 0 0 1083.7 36.3 Z" fill="url(#sweep)"/>
+      <circle class="blip" cx="1040" cy="98" r="5"/>
+      <circle class="blip b2" cx="890" cy="232" r="4"/>
+      <circle class="blip b3" cx="1065" cy="215" r="4"/>
+    </g>
+    <rect width="1200" height="320" fill="url(#veil)"/>
+
+    <text class="mono" x="64" y="84" font-size="15" letter-spacing="4" fill="#2DD4BF">SOC · BLUE TEAM · DETECTION ENGINEERING</text>
+    <rect x="64" y="102" width="56" height="4" fill="#2DD4BF"/>
+    <text class="name" x="62" y="186" textLength="640" lengthAdjust="spacingAndGlyphs">OMAR ABDELWAHED</text>
+    <text class="text" x="64" y="226">Cybersecurity Engineering Student · ESPRIT Tunis · Uni Marburg</text>
+    <text class="mono" x="64" y="262" font-size="15" letter-spacing="1" fill="#F59E0B">Wazuh · Suricata · TheHive · MISP · MITRE ATT&amp;CK</text>
+  </g>
+</svg>
